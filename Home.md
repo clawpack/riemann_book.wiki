@@ -2,16 +2,16 @@
 A mini-wiki to add helpful links and comments for the Riemann book.
 
 ### Backward compatibility?
-Can we convert new jupyter notebooks to be able to open them in the old ipython notebook?
-Will mpld3 remain in future Jupyter notebook releases? 
+* Can we convert new jupyter notebooks to be able to open them in the old ipython notebook?
+* Will mpld3 remain in future Jupyter notebook releases? 
 
 ### Citations in Jupyter notebooks:
-See this link:
+* See this link:
 http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citations/Tutorial.ipynb
-Cross referencing? Citations between different jpy notebooks.
+* Cross referencing? Citations between different jpy notebooks.
 
 ### Jupyter books with different CSS Styles
-https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
+* https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
 
 ### Examples
 ##### Clawpack notebooks
