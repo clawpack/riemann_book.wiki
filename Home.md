@@ -3,19 +3,50 @@ A mini-wiki to add helpful links and comments for the Riemann book.
 
 ### Backward compatibility?
 * Can we convert new jupyter notebooks to be able to open them in the old ipython notebook?
+
+  Yes -- see http://ipython.org/ipython-doc/3/notebook/nbconvert.html,
+
+      ipython nbconvert --to notebook --nbformat 3 mynotebook
+
 * Will mpld3 remain in future Jupyter notebook releases? 
+
+### Equation numbering:
+
+* http://stackoverflow.com/questions/18823779/ipython-notebook-and-mathjax-labeled-equations
+
+* Min: Enabling equation numbers is easy with one big caveat: MathJax numbers equations as they render, which means you get weird out-of-order numbers when you are editing equations in the live notebook, unless you reset the index and re-render all markdown every time you edit a single equation. Numbering works fine in a static export, such as on nbviewer. There’s even a [PR](https://github.com/jupyter/nbviewer/pull/459) currently under discussion that would enable it on nbviewer by default.
 
 ### Citations in Jupyter notebooks:
 * See this link:
 http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citations/Tutorial.ipynb
 * Cross referencing? Citations between different jpy notebooks.
 
-### Jupyter books with different CSS Styles
-* https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
+  Fernando: They work as regular markdown links [reference text](notebook-filename.ipynb#anchor).  You can add anchors with standard html syntax, for example to refer to a heading:
+
+      ### <a name="tith"></a>This is the Heading
+
+  then you can link to it as `[interesting](foo.ipynb#tith)`.
+
+### Turning into a book:
+
+* Regarding CSS, Min's comment: The HTML and CSS of the notebook display is similarly not a stable or public API. Changing some fonts and colors is reasonably straightforward, but more subtle adjustments of layout or inner items is likely to break, especially as we are planning to completely rewrite how our layout is done with phosphor.
+
+* To export to pdf for printing as a book?  Fernando's suggestions:
+
+  1. Export to LaTeX with custom templates and do the heavy-duty customization in LaTeX.
+
+  2. See Hans Petter's DocOnce: https://github.com/hplgit/doconce.
+
 
 ### Examples
+
+##### Jupyter books with different CSS Styles
+* https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
+* https://github.com/nsonnad/base16-ipython-notebook
+
 ##### Clawpack notebooks
 http://www.clawpack.org/notebooks.html
+
 ##### Interactive phase plane demonstration 
 http://nbviewer.ipython.org/github/maojrs/ipynotebooks/blob/master/PPlane_GUI.ipynb
 
