@@ -60,7 +60,7 @@ http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citat
 
   1. Export to LaTeX with custom templates and do the heavy-duty customization in LaTeX.
 
-  2. See Hans Petter's DocOnce: https://github.com/hplgit/doconce.
+  2. See Hans Petter's DocOnce: https://github.com/hplgit/doconce, http://hplgit.github.io/doconce/doc/web/index.html.
 
 
 ### Examples
