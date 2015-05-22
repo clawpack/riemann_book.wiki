@@ -16,6 +16,29 @@ A mini-wiki to add helpful links and comments for the Riemann book.
 
 * Min: Enabling equation numbers is easy with one big caveat: MathJax numbers equations as they render, which means you get weird out-of-order numbers when you are editing equations in the live notebook, unless you reset the index and re-render all markdown every time you edit a single equation. Numbering works fine in a static export, such as on nbviewer. There’s even a [PR](https://github.com/jupyter/nbviewer/pull/459) currently under discussion that would enable it on nbviewer by default.
 
+* To enable, use this function in the notebook...
+
+        from IPython.display import display, Javascript
+
+        def enable_equation_numbers():
+            display(Javascript("""
+            MathJax.Hub.Config({
+               TeX: {
+                   equationNumbers: {
+                       autoNumber: "AMS",
+                       useLabelIds: true
+                   }
+               },
+            })"""))
+            
+        enable_equation_numbers()
+
+  Then in a markdown cell:
+
+      \begin{equation}
+      x = 5
+      \end{equation}
+
 ### Citations in Jupyter notebooks:
 * See this link:
 http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citations/Tutorial.ipynb
