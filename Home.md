@@ -50,6 +50,8 @@ http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citat
 
   then you can link to it as `[interesting](foo.ipynb#tith)`.
 
+* See also: http://www.davidketcheson.info/2014/05/28/hyperpython.html
+
 ### Turning into a book:
 
 * Regarding CSS, Min's comment: The HTML and CSS of the notebook display is similarly not a stable or public API. Changing some fonts and colors is reasonably straightforward, but more subtle adjustments of layout or inner items is likely to break, especially as we are planning to completely rewrite how our layout is done with phosphor.
@@ -63,7 +65,9 @@ http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citat
 
 ### Examples
 
-##### Jupyter books with different CSS Styles
+##### CSS Styles
+
+* http://nbviewer.ipython.org/github/ketch/teaching-numerics-with-notebooks/blob/master/Styling_notebooks.ipynb
 * https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
 * https://github.com/nsonnad/base16-ipython-notebook
 
