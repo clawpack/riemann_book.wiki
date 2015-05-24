@@ -63,6 +63,8 @@ http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citat
 
   2. See Hans Petter's DocOnce: https://github.com/hplgit/doconce, http://hplgit.github.io/doconce/doc/web/index.html.
 
+[[DocOnce cheat sheet]]
+
 
 ### Examples
 
