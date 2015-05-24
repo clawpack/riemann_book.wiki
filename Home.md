@@ -42,6 +42,7 @@ A mini-wiki to add helpful links and comments for the Riemann book.
 ### Citations in Jupyter notebooks:
 * See this link:
 http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citations/Tutorial.ipynb
+* Also: https://github.com/takluyver/cite2c
 * Cross referencing? Citations between different jpy notebooks.
 
   Fernando: They work as regular markdown links [reference text](notebook-filename.ipynb#anchor).  You can add anchors with standard html syntax, for example to refer to a heading:
