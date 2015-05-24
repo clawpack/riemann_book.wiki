@@ -51,7 +51,7 @@ http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citat
 
   then you can link to it as `[interesting](foo.ipynb#tith)`.
 
-* See also: http://www.davidketcheson.info/2014/05/28/hyperpython.html
+  David: actually, markdown headings are automatically anchors.  Just click on the paragraph symbol to get the anchor reference.
 
 ### Turning into a book:
 
@@ -77,4 +77,7 @@ http://www.clawpack.org/notebooks.html
 
 ##### Interactive phase plane demonstration 
 http://nbviewer.ipython.org/github/maojrs/ipynotebooks/blob/master/PPlane_GUI.ipynb
+
+##### Hyperlinks between notebooks
+http://www.davidketcheson.info/2014/05/28/hyperpython.html
 
