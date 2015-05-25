@@ -16,7 +16,13 @@ DATE: today
 ```
 
 Generate notebook:
+    
     doconce format ipynb myfile
+
+Generate pdf:
+
+    doconce format pdflatex myfile --latex_code_style=lst
+    pdflatex myfile
 
 Code: put it in blocks like
 
