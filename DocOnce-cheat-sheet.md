@@ -47,6 +47,23 @@ Headings: use === on both sides.
 Links:
 Markdown-style links work fine for notebooks, because they just get inserted as-is to the notebook, which interprets them correctly.  But that won't work for converting with doconce to other formats; see http://hplgit.github.io/doconce/doc/pub/quickref/quickref.html and scroll down to "Hyperlinks".
 
+## Editing the Doconce file while running code in the notebook
+It's a bit of a hassle to use Doconce with code that you are still developing and debugging in the notebook.  It would be ideal to have the interactive code experience of the notebook combined with the readable Doconce text file.  The best setup I have so far goes like this:
+
+Create a shell script `run_do.sh` with the following contents:
+
+```sh
+#!/bin/bash
+doconce format ipynb *.do
+```
+Then on Mac OS X use `fswatch` (`brew install fswatch`):
+
+    fswatch /my/directory/*.do | xargs -n1 /path/to/run_do.sh
+
+Now, whenever a `.do` file changes, the corresponding IPython notebook is automatically regenerated.  This means, of course, that changes made in the notebook will get overwritten.  Also, you have to reload the browser page to get the updated notebook, which makes it quite clunky.
+
+On other *nix OSes, you can use `inotifywatch` in place of `fswatch`.
+
 ##Caveats
 
 `%matplotlib inline` is automatically put at the top of cells where you import matplotlib.
