@@ -47,7 +47,7 @@ Headings: use === on both sides.
 Links:
 Markdown-style links work fine for notebooks, because they just get inserted as-is to the notebook, which interprets them correctly.  But that won't work for converting with doconce to other formats; see http://hplgit.github.io/doconce/doc/pub/quickref/quickref.html and scroll down to "Hyperlinks".
 
-Caveats:
+##Caveats
 
 `%matplotlib inline` is automatically put at the top of cells where you import matplotlib.
 I don't know how to break text in to multiple cells if there is no code in between.
