@@ -24,6 +24,8 @@ Generate pdf:
     doconce format pdflatex myfile --latex_code_style=lst
     pdflatex myfile
 
+##Markup
+
 Code: put it in blocks like
 
 ```
