@@ -64,6 +64,8 @@ Now, whenever a `.do` file changes, the corresponding IPython notebook is automa
 
 On other *nix OSes, you can use `inotifywatch` in place of `fswatch`.
 
+What would be ideal: 2-way lossless conversion between .ipynb and .do formats.  Doesn't exist yet.
+
 ##Caveats
 
 `%matplotlib inline` is automatically put at the top of cells where you import matplotlib.
