@@ -73,6 +73,4 @@ I don't know how to break text in to multiple cells if there is no code in betwe
 
 No automatic solution for getting the output (figures, etc.) that the notebook would generate into the doconce file?
 
-Extra newline at end of each code cell
-
 Converting to Latex and then trying to run pdflatex gave me tons of errors.
