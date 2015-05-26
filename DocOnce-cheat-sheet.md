@@ -64,7 +64,7 @@ Now, whenever a `.do` file changes, the corresponding IPython notebook is automa
 
 On other *nix OSes, you can use `inotifywatch` in place of `fswatch`.
 
-What would be ideal: 2-way lossless conversion between .ipynb and .do formats.  Doesn't exist yet.
+What would be ideal: 2-way lossless conversion between .ipynb and .do formats.  HPL has made this closer to a reality: https://github.com/hplgit/doconce/issues/29.
 
 ##Caveats
 
