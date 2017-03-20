@@ -40,6 +40,9 @@ A mini-wiki to add helpful links and comments for the Riemann book.
       \end{equation}
 
 ### Citations in Jupyter notebooks:
+For what we are actually using, see https://github.com/clawpack/riemann_book/wiki/Citations
+
+Older notes:
 * See this link:
 http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citations/Tutorial.ipynb
 * Also: https://github.com/takluyver/cite2c
