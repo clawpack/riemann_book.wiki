@@ -7,11 +7,13 @@
 
 ## Why is this important
 
+ - Many important physical systems can be described by Hyperbolic PDEs; for example: sound waves, light waves, water waves, traffic jams, fluid dynamics
+ - Discontinuities arise naturally in the solution of these systems
  - For a broad class of problems (even nonlinear PDEs) the Riemann solution is a similarity solution
- - Solution `q(x,t) = Q(x/t)` can often be computed analytically
+ - Solution `q(x,t) = Q(x/t)` *(use tilde or capital?)* can often be computed analytically
  - Understanding Riemann solutions is a fundamental tool in analyzing the mathematical structure of solutions, and interpreting physical phenomena.  
  - For many physical problems the waves are one of three types: shocks, rarefactions, or contact discontinuities
- - Riemann solvers are a key building block for numerical methods
+ - Riemann solvers are a key building block for numerical methods, including in multiple dimensions
 
 ## What is a hyperbolic equation?
 
