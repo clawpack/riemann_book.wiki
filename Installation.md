@@ -5,6 +5,7 @@
 - jupyter
 - ipywidgets
 - mpl_toolkits
+- equation-numbering nbextension
 
 # Installation
 First, install a Fortran compiler.  Then:
@@ -24,6 +25,9 @@ git clone https://github.com/clawpack/riemann_book
 cd riemann_book
 pip install -r requirements.txt
 jupyter nbextension enable --py widgetsnbextension
+pip install jupyter_contrib_nbextensions
+jupyter contrib nbextension install --user
+jupyter nbextension enable equation-numbering/main
 ```
 
 You can test your installation by running
