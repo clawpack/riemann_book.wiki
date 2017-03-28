@@ -5,3 +5,4 @@
 Questions:
 - Leave a blank line above/below equations?
 - pmatrix or bmatrix?
+- Use subscript * or m when there is one middle state?  What about when there are two?
