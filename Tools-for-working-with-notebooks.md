@@ -10,4 +10,4 @@ To enable git diffing with nbdime:
 
 To activate nbstripout as a pre-commit hook in a given repository:
 
-  nbstripout --install
+    nbstripout --install
