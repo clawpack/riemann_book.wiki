@@ -3,7 +3,7 @@
 We are using bibtex for citations; add entries as necessary to `riemann.bib`.
 To insert a citation in a notebook, follow this pattern:
 
-    <cite data-cite="toro2013riemann"><a href="riemann.html#toro2013riemann">(Toro, 2013)<a></cite>
+    <cite data-cite="toro2013riemann"><a href="riemann.html#toro2013riemann">(Toro, 2013)</a></cite>
 
 The value appearing in the html tag and the hyperlink should match the cite key
 in the bibtex file.
