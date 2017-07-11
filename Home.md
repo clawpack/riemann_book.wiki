@@ -58,6 +58,10 @@ http://nbviewer.ipython.org/github/HHammond/nbconvert-examples/blob/master/citat
 
 ### Turning into a book:
 
+We are now using [bookbook](https://github.com/takluyver/bookbook). See the `make_pdf.py` script and `riemann.tplx`.
+
+Older notes:
+
 * Regarding CSS, Min's comment: The HTML and CSS of the notebook display is similarly not a stable or public API. Changing some fonts and colors is reasonably straightforward, but more subtle adjustments of layout or inner items is likely to break, especially as we are planning to completely rewrite how our layout is done with phosphor.
 
 * To export to pdf for printing as a book?  Fernando's suggestions:
