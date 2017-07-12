@@ -72,6 +72,10 @@ Older notes:
 
 [[DocOnce cheat sheet]]
 
+### Turning into html files:
+
+* Run the script `make_html_on_master.py` with the desired set of notebooks.  This creates `build_html` containing the html files.
+* To post on the webpage, check out the `gh-pages` branch, copy the files from `build_html` to `html` directory, commit, and push.  They show up at http://www.clawpack.org/riemann_book/.
 
 ### Examples
 
