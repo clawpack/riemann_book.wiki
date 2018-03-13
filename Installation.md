@@ -7,6 +7,10 @@
 - mpl_toolkits
 - equation-numbering nbextension
 
+## Additional dependencies to create the pdf version:
+- bookbook
+- jupyter_contrib_nbextensions
+
 # Installation
 First, install a Fortran compiler.  Then:
 
