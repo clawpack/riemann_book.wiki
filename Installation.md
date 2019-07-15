@@ -1,7 +1,7 @@
 # Dependencies
 - matplotlib
 - numpy
-- clawpack, including the bleeding edge version of clawpack.riemann
+- clawpack version 5.6.0 or later
 - jupyter
 - ipywidgets
 - mpl_toolkits
