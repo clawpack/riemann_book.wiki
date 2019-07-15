@@ -15,16 +15,7 @@
 First, install a Fortran compiler.  Then:
 
 ```
-git clone --branch=master --depth=100 --quiet git://github.com/clawpack/clawpack
-cd clawpack
-git submodule init
-git submodule update clawutil visclaw riemann
-cd riemann
-git checkout master
-git pull # get very latest Riemann
-cd ..
-python setup.py install
-cd ..
+pip install clawpack
 git clone https://github.com/clawpack/riemann_book
 cd riemann_book
 pip install -r requirements.txt
