@@ -2,7 +2,7 @@
 - Fortran compiler, e.g. gfortran
 - matplotlib
 - numpy
-- clawpack version 5.6.0 or later
+- [clawpack](http://www.clawpack.org) version 5.6.0 or later
 - jupyter
 - ipywidgets
 - mpl_toolkits
