@@ -1,4 +1,5 @@
 # Dependencies
+- Fortran compile, e.g. gfortran
 - matplotlib
 - numpy
 - clawpack version 5.6.0 or later
