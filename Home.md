@@ -74,8 +74,15 @@ Older notes:
 
 ### Turning into html files:
 
-* Run the script `make_html_on_master.py` with the desired set of notebooks.  This creates `build_html` containing the html files.
+* Check out the **FA16** or **master** branch and run the script `make_html.py` after editing to indicate the desired set of notebooks.  This creates `build_html` containing the html files.
 * To post on the webpage, check out the `gh-pages` branch, copy the files from `build_html` to `html` directory, commit, and push.  They show up at http://www.clawpack.org/riemann_book/.
+
+### Interactive phase plane plots
+Interactive javascript GUI's for exploring the phase place are shown
+on [this page](http://www.clawpack.org/riemann_book/index.html) and in [Acoustics.ipynb](http://www.clawpack.org/riemann_book/html/Acoustics.html), for example.
+
+The code that generates these can be found at
+http://nbviewer.ipython.org/github/maojrs/ipynotebooks/blob/master/PPlane_GUI.ipynb
 
 ### Examples
 
@@ -86,10 +93,7 @@ Older notes:
 * https://github.com/nsonnad/base16-ipython-notebook
 
 ##### Clawpack notebooks
-http://www.clawpack.org/notebooks.html
-
-##### Interactive phase plane demonstration 
-http://nbviewer.ipython.org/github/maojrs/ipynotebooks/blob/master/PPlane_GUI.ipynb
+http://www.clawpack.org/gallery/notebooks.html
 
 ##### Hyperlinks between notebooks
 http://www.davidketcheson.info/2014/05/28/hyperpython.html
