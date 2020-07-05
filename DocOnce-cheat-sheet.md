@@ -1,4 +1,6 @@
-#Installation
+We considered using [DocOnce](https://github.com/hplgit/doconce), a package originally developed by Hans Petter Langtangen.  This is not currently being used for this project, but here are some notes that may be useful to others...
+
+# Installation
 
     git clone https://github.com/hplgit/doconce.git
     cd doconce
